@@ -1,0 +1,20 @@
+Drama 4704
+Comedy 3753
+Thriller 2873
+Action 2348
+Romance 1691
+Horror 1615
+Adventure 1441
+Crime 1344
+Family 1213
+Science Fiction 1212
+Fantasy 900
+Mystery 796
+Animation 698
+Documentary 517
+Music 402
+History 331
+War 267
+Foreign 187
+Western 165
+TV Movie 164
